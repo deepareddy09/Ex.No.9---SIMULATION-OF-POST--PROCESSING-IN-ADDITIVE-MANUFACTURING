@@ -47,8 +47,16 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="811" height="422" alt="Screenshot 2026-12-08 105343" src="https://github.com/user-attachments/assets/f1788b7b-34c5-4c17-a540-af9e3fa4c74c" />
+
+<img width="806" height="417" alt="Screenshot 2026-12-08 105351" src="https://github.com/user-attachments/assets/0b953e89-2713-45ad-a886-a80b04070812" />
+
+<img width="811" height="425" alt="Screenshot 2026-12-08 105401" src="https://github.com/user-attachments/assets/f5bcce19-1551-4214-b97f-6f9ce5ba4de2" />
+
+
+
+### Name: DEEPA REDDY D
+### Register Number: 26009621
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
